@@ -7,3 +7,5 @@ h1 { font-size: 2rem; margin: 0 0 1rem; }
 h2 { font-size: 1.3rem; margin: 2.25rem 0 .5rem; }
 a { color: inherit; overflow-wrap: anywhere; }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--filet); font-size: .9375rem; }
+.bouton { display: block; padding: .9rem 1.25rem; border-radius: 999px; background: var(--texte); color: var(--fond); font-weight: 600; text-align: center; text-decoration: none; }
+[hidden] { display: none; }
