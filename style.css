@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; --fond: #fcf8ee; --texte: #0f4245; --filet: #0f424533; }
+@media (prefers-color-scheme: dark) { :root { --fond: #0b1719; --texte: #fcf8ee; --filet: #fcf8ee33; } }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 1.0625rem/1.6 -apple-system, system-ui, sans-serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+h1, h2 { font-family: ui-serif, Georgia, serif; font-weight: 500; line-height: 1.25; }
+h1 { font-size: 2rem; margin: 0 0 1rem; }
+h2 { font-size: 1.3rem; margin: 2.25rem 0 .5rem; }
+a { color: inherit; overflow-wrap: anywhere; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--filet); font-size: .9375rem; }
